@@ -19,6 +19,10 @@ Back in high school, a few friends and I wrote a novel together.
 
 Years later, I'm turning that story into an indie pixel art game.
 
+![Tuimo game background showing our high school courtyard and its silver fountain at dusk](./tuimo-sanctuary.webp)
+
+I based this scene on a photo of our school. Anyone who graduated from No. 27 High School (二十七中学) will recognize our campus at a glance.
+
 *Some stories stay with you long after you've finished writing them.*
 
 ## 🌍 Selected Open Source Contributions
